@@ -5,4 +5,5 @@ https://github.com/isuvorov/babel-starter-kit/tree/express
 git clone -b express https://github.com/isuvorov/babel-starter-kit.git skb2
 
 Не забываем сделать: npm install
+
 Запускать проект для разработки: npm run dev
